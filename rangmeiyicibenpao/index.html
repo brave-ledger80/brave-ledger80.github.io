@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体育boysboys11_青少年体育训练营_校园篮球足球体能</title>
+<meta name="description" content="体育boysboys11是面向青少年的体育训练品牌，专注校园篮球、足球与体能训练课程，提供分龄教学、赛事活动与运动成长档案服务。">
+<meta name="keywords" content="体育boysboys11,青少年体育培训,校园篮球,足球训练,体能训练营">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1b6ef3;
+    --brand-dark:#0f4fbe;
+    --brand-soft:#e8f0ff;
+    --accent:#ff7a45;
+    --accent-soft:#fff1e8;
+    --ink:#16202e;
+    --ink-2:#3c4a5c;
+    --muted:#6b7a8c;
+    --line:#dfe6ef;
+    --bg:#f6f9fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(22,32,46,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.6rem + .55vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(var(--maxw),92%);margin-inline:auto}
+
+  /* 顶部信息条 */
+  .topbar{background:var(--brand-dark);color:#eaf1ff;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+  .topbar span{opacity:.92}
+
+  /* 头部导航 */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink)}
+  .logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#4f9bff);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900}
+  nav.main ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+  nav.main a{color:var(--ink-2);font-weight:600;font-size:.94rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand)}
+  .nav-actions{display:flex;align-items:center;gap:.6rem}
+  .btn{cursor:pointer;border:none;font-family:inherit;font-size:.9rem;font-weight:700;border-radius:999px;padding:.6rem 1.15rem;transition:transform .18s,box-shadow .18s,background .18s;min-height:44px}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(27,110,243,.32)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{background:var(--brand-soft);color:var(--brand-dark)}
+  .btn-ghost:hover{background:#d8e6ff}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:#ef6531;transform:translateY(-2px)}
+  .hamburger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .hamburger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .hamburger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f4fbe 0%,#1b6ef3 46%,#38a1ff 100%);color:#fff}
+  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.28),transparent 52%)}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem}
+  .hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);color:#fff;padding:.35rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em}
+  h1{font-size:clamp(1.95rem,1rem + 3.1vw,3.1rem);line-height:1.24;margin:1rem 0 .9rem;font-weight:900;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:#ffe066}
+  .hero p.lead{font-size:1.03rem;color:#e3edff;margin:0 0 1.6rem;max-width:36em}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:2rem;margin-top:2.1rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.6rem;font-weight:900;color:#fff}
+  .hero-stats div span{font-size:.84rem;color:#c8dcff}
+  .hero-media{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(6,24,58,.4);border:3px solid rgba(255,255,255,.22)}
+  .hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+  /* 区块通用 */
+  section{padding:4.2rem 0}
+  section.alt{background:#fff}
+  .sec-head{max-width:44rem;margin-bottom:2.2rem}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase;margin-bottom:.5rem}
+  h2{font-size:clamp(1.5rem,.9rem + 1.7vw,2.25rem);line-height:1.32;margin:0 0 .7rem;font-weight:800}
+  h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:800}
+  .sec-head p{color:var(--muted);margin:0}
+
+  /* 优势卡片 */
+  .grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c5d7f5}
+  .card .ico{width:48px;height:48px;border-radius:14px;background:var(--brand-soft);display:grid;place-items:center;font-size:1.35rem;margin-bottom:.9rem}
+  .card p{color:var(--ink-2);margin:0;font-size:.95rem}
+
+  /* 课程筛选 */
+  .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+  .chip{cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;font-weight:700;font-family:inherit;transition:.2s}
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 5px 14px rgba(27,110,243,.28)}
+  .search-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+  .search-row input{flex:1 1 220px;min-width:0;padding:.72rem 1rem;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink)}
+  .search-row input::placeholder{color:#9aa8b8}
+  .result-tip{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+  .course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .course{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+  .course:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .course .thumb{position:relative}
+  .course .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .course .tag{position:absolute;left:.8rem;top:.8rem;background:rgba(15,79,190,.92);color:#fff;font-size:.75rem;font-weight:700;padding:.22rem .62rem;border-radius:999px}
+  .course-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .course-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+  .course-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;margin-top:auto}
+  .empty{display:none;text-align:center;color:var(--muted);padding:2.2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* 特色横幅 */
+  .banner{background:linear-gradient(120deg,#0f4fbe,#2f86ff);color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;overflow:hidden}
+  .banner h2{color:#fff}
+  .banner p{color:#dbe8ff;margin:0}
+  .banner img{border-radius:16px;aspect-ratio:3/2;object-fit:cover;width:100%;box-shadow:0 18px 44px rgba(4,20,50,.35)}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid #cfe0fb;padding-left:1.5rem;display:grid;gap:1.6rem}
+  .timeline li{position:relative}
+  .timeline li::before{content:"";position:absolute;left:-1.99rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #e2edff}
+  .timeline .when{font-size:.82rem;font-weight:800;color:var(--brand);letter-spacing:.04em}
+  .timeline p{margin:.25rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+  /* 学员评价 */
+  .review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+  .review .stars{color:#ffb400;letter-spacing:.14em;font-size:.92rem}
+  .review blockquote{margin:.6rem 0 1rem;color:var(--ink-2);font-size:.96rem}
+  .review footer{display:flex;align-items:center;gap:.7rem;font-size:.86rem;color:var(--muted)}
+  .review footer .ava{width:38px;height:38px;border-radius:50%;object-fit:cover}
+  .like-row{display:flex;align-items:center;gap:.8rem;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+  .like-btn,.fav-btn{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.84rem;font-weight:700;color:var(--ink-2);font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;min-height:38px}
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .like-btn[aria-pressed="true"]{background:#ffe9e0;border-color:#ffb596;color:#c2410c}
+  .fav-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:#a9c8fb;color:var(--brand-dark)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.85rem;max-width:56rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);padding:1.05rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  .faq-q span.sign{color:var(--brand);font-size:1.25rem;font-weight:800;transition:transform .22s}
+  .faq-q[aria-expanded="true"] span.sign{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.94rem}
+  .faq-a.open{display:block}
+
+  /* 联系 / CTA */
+  .cta-box{background:linear-gradient(135deg,#16202e,#22324a);color:#fff;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+  .cta-box h2{color:#fff}
+  .cta-box p{color:#c2cede;margin:0 0 1.2rem}
+  .form-note{font-size:.82rem;color:#9fb0c5;margin-top:.7rem}
+  .field{display:grid;gap:.45rem;margin-bottom:.9rem}
+  .field label{font-size:.86rem;font-weight:700;color:#dbe4ef}
+  .field input,.field select{width:100%;padding:.72rem .9rem;border-radius:11px;border:1px solid #3a4a61;background:#1c2735;color:#fff;font-family:inherit;font-size:.94rem}
+  .field input::placeholder{color:#7d8ea3}
+
+  /* 页脚 */
+  footer.site{background:#101a26;color:#a8b6c8;padding:3rem 0 1.6rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+  footer.site a{color:#a8b6c8}
+  footer.site a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid #24334a;margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d8ea3}
+
+  /* 悬浮工具 */
+  .float-tools{position:fixed;right:1rem;bottom:1.2rem;display:grid;gap:.6rem;z-index:60}
+  .float-tools button{width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1.05rem;color:var(--ink-2);box-shadow:var(--shadow);transition:.2s;display:grid;place-items:center}
+  .float-tools button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+  #toTop{opacity:0;pointer-events:none}
+  #toTop.show{opacity:1;pointer-events:auto}
+
+  /* Toast */
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);background:#16202e;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .grid-cards,.course-grid{grid-template-columns:repeat(2,1fr)}
+    .hero .wrap{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+    .hero-media{order:-1}
+    .banner,.cta-box{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(22,32,46,.1);display:none}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem}
+    nav.main ul li{border-bottom:1px solid var(--line)}
+    nav.main a{display:block;padding:.85rem 0}
+    .hamburger{display:flex}
+    .nav-actions .btn-primary{display:none}
+    .grid-cards,.course-grid,.review-grid{grid-template-columns:1fr}
+    section{padding:3rem 0}
+    .hero-stats{gap:1.4rem}
+    .foot-grid{grid-template-columns:1fr}
+    .banner,.cta-box{padding:1.6rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>体育boysboys11 · 青少年运动成长中心</span>
+    <span>2026 冬季班招生中 · 咨询热线 400-812-6711</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="体育boysboys11 首页">
+      <span class="mark" aria-hidden="true">11</span>
+      <span>体育boysboys11</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#courses">训练课程</a></li>
+        <li><a href="#feature">训练体系</a></li>
+        <li><a href="#events">赛事活动</a></li>
+        <li><a href="#voices">学员评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名咨询</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#join">预约试训</a>
+      <button class="hamburger" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="hero-badge">体育boysboys11 · 分龄科学训练</span>
+        <h1 id="heroTitle">让每一次奔跑，都成为<em>体育boysboys11</em>少年的底气</h1>
+        <p class="lead">体育boysboys11 是一支专注 6—16 岁青少年的运动训练品牌，围绕篮球、足球与体能三大主线，用分龄课程、可视化成长档案和常态赛事，让孩子在真实对抗中建立技术、体能与自信。</p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#join">领取体验课</a>
+          <a class="btn btn-ghost" href="#courses">查看全部课程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>合作训练场地</span></div>
+          <div><strong>12,800+</strong><span>在训学员</span></div>
+          <div><strong>240+</strong><span>年度赛事场次</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="体育boysboys11 青训教练指导少年进行户外体能跑训练" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2 id="aboutTitle">为什么家长把体育boysboys11 当作长期伙伴</h2>
+        <p>我们从不让训练停留在“出汗”层面。体育boysboys11 的教练团队把每一次训练拆成热身、技术、对抗、复盘四个环节，用可记录的指标替代模糊的感觉，让进步看得见、说得清。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>分龄训练设计</h3>
+          <p>6—8 岁以协调性与球感为主，9—12 岁强化技术定型与小组配合，13—16 岁进入战术理解与专项体能阶段，每个年龄段都有独立教案与考核标准。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>成长档案可追踪</h3>
+          <p>每位学员拥有专属训练档案，记录出勤、技能测试、比赛数据和阶段评语，家长可在移动端查看季度成长报告，避免训练方向凭经验猜测。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>安全与伤病预防</h3>
+          <p>场馆全部铺设弹性运动地胶，教练持证上岗并配备急救培训，课前进行体态与足型筛查，把扭伤、拉伤等常见风险提前控制在训练设计之中。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏆</div>
+          <h3>常态化赛事体系</h3>
+          <p>每月校内对抗、每季城市邀请赛、每年成长挑战赛，让体育boysboys11 的学员始终有明确的阶段目标，训练动力来自真实赛场而非口头鼓励。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>小班分组教学</h3>
+          <p>常规班师生比控制在 1:8 以内，同水平分组升降级，避免“有人吃不饱、有人跟不上”，教练能够逐一点评每个孩子的动作细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>学业与运动兼顾</h3>
+          <p>训练时段覆盖放学后、周末与假期，课程强度按学期节奏调整，帮助孩子在不打乱学习计划的前提下保持稳定运动习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程筛选 -->
+  <section id="courses" class="alt" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Training Courses</span>
+        <h2 id="coursesTitle">体育boysboys11 训练课程总览</h2>
+        <p>按项目、年龄或名称快速筛选，找到适合孩子当前阶段的训练方案。所有课程均支持单次体验与整季度报名。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="课程分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="篮球" aria-pressed="false">篮球</button>
+        <button class="chip" data-filter="足球" aria-pressed="false">足球</button>
+        <button class="chip" data-filter="体能" aria-pressed="false">体能与田径</button>
+        <button class="chip" data-filter="综合" aria-pressed="false">综合提高</button>
+      </div>
+
+      <div class="search-row">
+        <label for="courseSearch" class="sr-only" style="position:absolute;left:-9999px">搜索课程</label>
+        <input type="search" id="courseSearch" placeholder="输入课程名称或关键词，例如 篮球、体能、周末班" autocomplete="off">
+        <span class="result-tip" id="resultTip" aria-live="polite">共 6 门课程</span>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+
+        <article class="course" data-cat="篮球" data-name="篮球启蒙小班 篮球基础 少儿篮球">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="体育boysboys11 篮球启蒙小班学员练习运球上篮" loading="lazy">
+            <span class="tag">篮球 · 6—9 岁</span>
+          </div>
+          <div class="course-body">
+            <h3>篮球启蒙小班</h3>
+            <p>从持球姿势、双手运球到三步上篮，重点建立球感与身体协调，配合趣味接力游戏提升训练专注度。</p>
+            <div class="course-meta"><span>每周 2 次</span><span>60 分钟</span><span>1:8 小班</span></div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="篮球" data-name="少年篮球技术提高 半场攻防 战术配合">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="体育boysboys11 少年篮球提高班进行半场攻防对抗" loading="lazy">
+            <span class="tag">篮球 · 10—13 岁</span>
+          </div>
+          <div class="course-body">
+            <h3>少年篮球技术提高</h3>
+            <p>强化变向突破、急停跳投与挡拆配合，通过三对三半场攻防理解空间与决策，衔接校队选拔要求。</p>
+            <div class="course-meta"><span>每周 3 次</span><span>90 分钟</span><span>含体测</span></div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="足球" data-name="足球脚下技术 传接球 小组配合">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?auto=format&fit=crop&w=700&q=70" alt="体育boysboys11 足球班的青少年在草坪上进行传接球练习" loading="lazy">
+            <span class="tag">足球 · 7—11 岁</span>
+          </div>
+          <div class="course-body">
+            <h3>足球脚下技术班</h3>
+            <p>围绕停球、传球、带球与射门四项基本功展开，加入小场地四对四比赛，让技术在真实对抗中稳定下来。</p>
+            <div class="course-meta"><span>每周 2 次</span><span>75 分钟</span><span>草皮场地</span></div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="足球" data-name="青少年足球战术 位置意识 比赛阅读">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=700&q=70" alt="体育boysboys11 足球战术班学员进行站位与跑动线路演练" loading="lazy">
+            <span class="tag">足球 · 12—16 岁</span>
+          </div>
+          <div class="course-body">
+            <h3>青少年足球战术班</h3>
+            <p>讲解阵型转换、边路推进与防守压迫，用视频复盘拆解比赛片段，培养孩子的场上阅读能力与沟通习惯。</p>
+            <div class="course-meta"><span>每周 2 次</span><span>90 分钟</span><span>视频复盘</span></div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="体能" data-name="基础体能 速度 灵敏 柔韧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=700&q=70" alt="体育boysboys11 体能课上青少年进行敏捷梯与短距离冲刺训练" loading="lazy">
+            <span class="tag">体能 · 8—14 岁</span>
+          </div>
+          <div class="course-body">
+            <h3>青少年基础体能</h3>
+            <p>覆盖速度、灵敏、核心稳定与柔韧性，训练前做体态筛查，训练后安排拉伸放松，降低运动损伤概率。</p>
+            <div class="course-meta"><span>每周 2 次</span><span>60 分钟</span><span>体测报告</span></div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="综合" data-name="运动综合提高 综合体能 球类双修">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="体育boysboys11 综合提高班学员在田径跑道上进行折返跑测试" loading="lazy">
+            <span class="tag">综合 · 6—16 岁</span>
+          </div>
+          <div class="course-body">
+            <h3>运动综合提高班</h3>
+            <p>篮球与足球交替训练，搭配田径基础内容，适合尚未确定专项的孩子拓宽运动面，也为中考体育做准备。</p>
+            <div class="course-meta"><span>每周 2 次</span><span>80 分钟</span><span>跨项目</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyBox">没有匹配到相关课程，请尝试更换关键词，例如“篮球”“足球”或“体能”。</div>
+    </div>
+  </section>
+
+  <!-- 训练体系 -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <span class="eyebrow" style="color:#ffe066">Training System</span>
+          <h2 id="featureTitle">体育boysboys11 的“测—练—赛—评”闭环</h2>
+          <p>每期课程开始前完成基础测评，教练依据测评结果编排训练重点；训练中穿插小组对抗，每月安排一次赛事或挑战赛；阶段结束时输出书面评估，与家长沟通下一步训练方向。这个闭环让体育boysboys11 的课程能够随孩子的成长不断调整，而不是一整套教案用到底。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="体育boysboys11 教练使用训练记录板为青少年学员讲解训练计划" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛事活动 -->
+  <section id="events" class="alt" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Events</span>
+        <h2 id="eventsTitle">近期赛事与活动安排</h2>
+        <p>体育boysboys11 全年组织多层级赛事，以下为 2026 年冬季至 2027 年春季的部分活动计划，具体时间以各校区通知为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026 年 12 月 20 日</span>
+          <h3>冬季少年篮球三对三挑战赛</h3>
+          <p>面向 9—13 岁学员，采用小组循环加淘汰赛制，赛后由教练组评选技术表现与团队协作单项奖。</p>
+        </li>
+        <li>
+          <span class="when">2027 年 1 月 17 日</span>
+          <h3>寒假体能集训营</h3>
+          <p>为期五天的集中训练，上午速度快灵、下午球类专项，每日安排体测数据更新，结营发放个人挑战报告。</p>
+        </li>
+        <li>
+          <span class="when">2027 年 2 月 8 日</span>
+          <h3>城市青少年足球邀请赛</h3>
+          <p>邀请多所合作学校与俱乐部队伍同场交流，体育boysboys11 学员以小场地比赛形式参与，重在成长而非名次。</p>
+        </li>
+        <li>
+          <span class="when">2027 年 3 月 28 日</span>
+          <h3>春季家长开放观摩日</h3>
+          <p>开放课堂观摩与亲子体能挑战环节，家长可现场了解训练流程，并与教练面对面沟通孩子的阶段表现。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 学员评价 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voicesTitle">来自体育boysboys11 学员与家长的真实反馈</h2>
+        <p>点击“点赞”或“收藏”记录你的认同，收藏的课程与故事会在下次访问时保留在当前设备上。</p>
+      </div>
+      <div class="review-grid">
+
+        <article class="review">
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <blockquote>孩子从不敢上场到主动要求加练，用了一年时间。体育boysboys11 的教练不会只夸不指出问题，每次课后都会讲清楚今天练什么、下次改哪里，我心里很踏实。</blockquote>
+          <footer>
+            <img class="ava" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="体育boysboys11 学员家长陈女士头像" loading="lazy">
+            <span>陈女士 · 学员家长 · 篮球班</span>
+          </footer>
+          <div class="like-row">
+            <button class="like-btn" data-like aria-pressed="false">👍 点赞 <b class="count">128</b></button>
+            <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <blockquote>体育boysboys11 的小班分组很有效，我儿子和水平相近的队友一起练，对抗强度刚好，技术动作被教练纠正的次数比以前多得多，传球和停球明显稳了。</blockquote>
+          <footer>
+            <img class="ava" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="体育boysboys11 学员家长林先生头像" loading="lazy">
+            <span>林先生 · 学员家长 · 足球班</span>
+          </footer>
+          <div class="like-row">
+            <button class="like-btn" data-like aria-pressed="false">👍 点赞 <b class="count">96</b></button>
+            <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="评分 4.5 星">★★★★☆</div>
+          <blockquote>我本来只是想让女儿增强体质，没想到体育boysboys11 的体能课连体态都一起关注，做了一次足型筛查之后调整了训练重点，跑步姿势舒服了很多。</blockquote>
+          <footer>
+            <img class="ava" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="体育boysboys11 学员家长周女士头像" loading="lazy">
+            <span>周女士 · 学员家长 · 体能班</span>
+          </footer>
+          <div class="like-row">
+            <button class="like-btn" data-like aria-pressed="false">👍 点赞 <b class="count">73</b></button>
+            <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <blockquote>作为在训两年的老学员，我最喜欢每月的挑战赛。体育boysboys11 的教练会在赛前和我们一起拆解对手特点，虽然比赛不大，但每次都有真实目标，训练一点都不枯燥。</blockquote>
+          <footer>
+            <img class="ava" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="体育boysboys11 青年学员刘同学头像" loading="lazy">
+            <span>刘同学 · 在训学员 · 篮球提高班</span>
+          </footer>
+          <div class="like-row">
+            <button class="like-btn" data-like aria-pressed="false">👍 点赞 <b class="count">154</b></button>
+            <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">家长最常问的几个问题</h2>
+        <p>如果这里没有覆盖你的疑问，可以直接通过下方报名表单留下问题，校区老师会在工作时间联系你。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子完全没有运动基础，能直接报名体育boysboys11 的课程吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。体育boysboys11 每个项目都设置了启蒙阶段，教练会根据入班测评判断孩子的协调性与体能情况，安排到相应水平的小组，零基础学员通常从球感与动作模式开始，不必担心跟不上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">体验课怎么预约，需要准备什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">在本页填写报名表单或致电校区即可预约体验课。建议提前 15 分钟到场，穿着运动服与运动鞋，携带更换衣物与饮用水，现场会有教练先做基础体态观察与简短沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练强度会不会影响孩子的学习？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">体育boysboys11 的课程时段主要安排在放学后与周末，单次时长控制在 60 至 90 分钟之间，训练设计强调质量而非堆量，并保留充分的热身与放松时间，避免过度疲劳影响次日课堂状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中途请假或需要调整班次怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">学员可通过家长端提交请假，每个季度享有人数有限的补课额度，可在同水平班级的其他时段补上；如因搬家或学业安排需要调整班次，校区会协助重新匹配时段与分组。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">体育boysboys11 的教练资质如何把关？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">教练均须持有相关运动项目社会体育指导员或专项教学资质，并完成岗前急救与青少年训练安全培训。校区定期组织教案评审与课堂抽查，确保教学内容与年龄阶段匹配。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报名 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow" style="color:#ffe066">Join Us</span>
+          <h2 id="joinTitle">预约体育boysboys11 免费体验课</h2>
+          <p>留下孩子的基本信息与意向项目，校区老师会在 24 小时内联系你，确认体验课时间与场地。每个孩子可申请一次免费体态测评。</p>
+          <p class="form-note">我们仅将信息用于课程咨询与排课沟通，不会用于其他用途。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <div class="field">
+            <label for="name">家长姓名</label>
+            <input id="name" name="name" type="text" placeholder="请输入您的姓名" required>
+          </div>
+          <div class="field">
+            <label for="phone">联系手机</label>
+            <input id="phone" name="phone" type="tel" placeholder="请输入 11 位手机号" required>
+          </div>
+          <div class="field">
+            <label for="course">意向项目</label>
+            <select id="course" name="course">
+              <option value="篮球">篮球课程</option>
+              <option value="足球">足球课程</option>
+              <option value="体能">体能与田径课程</option>
+              <option value="综合">运动综合提高班</option>
+            </select>
+          </div>
+          <button class="btn btn-accent" type="submit" style="width:100%">提交预约</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>体育boysboys11</h4>
+        <p>面向青少年的运动成长中心，围绕篮球、足球与体能训练，提供分龄课程、赛事活动与成长档案服务，让孩子们在长期训练中积累技术、体能和勇气。</p>
+      </div>
+      <div>
+        <h4>课程项目</h4>
+        <ul>
+          <li><a href="#courses">篮球启蒙小班</a></li>
+          <li><a href="#courses">少年篮球技术提高</a></li>
+          <li><a href="#courses">足球脚下技术班</a></li>
+          <li><a href="#courses">青少年足球战术班</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌信息</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#feature">训练体系</a></li>
+          <li><a href="#events">赛事活动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>咨询热线：400-812-6711</li>
+          <li>服务时间：09:00—20:00</li>
+          <li>训练场地：36 个合作场馆</li>
+          <li>邮箱：hello@boys11.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 体育boysboys11 青少年运动成长中心</span>
+      <span>本页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="copyLink" aria-label="复制当前页面链接" title="复制链接">🔗</button>
+  <button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 课程筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var courses = Array.prototype.slice.call(document.querySelectorAll('.course'));
+  var searchInput = document.getElementById('courseSearch');
+  var resultTip = document.getElementById('resultTip');
+  var emptyBox = document.getElementById('emptyBox');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    courses.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = kw === '' || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = '共 ' + visible + ' 门课程';
+    emptyBox.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '👍 点赞 ';
+      }else{
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '❤ 已赞 ';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      toast(pressed ? '已取消收藏' : '已收藏这条反馈');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 报名表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var course = document.getElementById('course').value;
+    if(!name){ toast('请填写家长姓名'); return; }
+    if(!/^1\d{10}$/.test(phone)){ toast('请输入正确的 11 位手机号'); return; }
+    toast('已收到预约：' + name + '，意向 ' + course + ' 课程，稍后联系');
+    joinForm.reset();
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }catch(err){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsClub",
+  "name": "体育boysboys11",
+  "description": "体育boysboys11 是面向青少年的体育训练品牌，专注校园篮球、足球与体能训练课程，提供分龄教学、赛事活动与运动成长档案服务。",
+  "url": "https://www.boysboys11.example",
+  "telephone": "400-812-6711",
+  "email": "hello@boys11.example",
+  "areaServed": "中国",
+  "dateModified": "2026-12-03",
+  "sport": ["篮球", "足球", "田径体能"],
+  "makesOffer": {
+    "@type": "Offer",
+    "name": "青少年体育训练课程",
+    "category": "青少年体育培训",
+    "priceCurrency": "CNY"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "体育boysboys11 训练课程",
+    "itemListElement": [
+      {"@type":"Course","name":"篮球启蒙小班","description":"6—9 岁篮球基础与协调性训练"},
+      {"@type":"Course","name":"少年篮球技术提高","description":"10—13 岁篮球技术与半场攻防"},
+      {"@type":"Course","name":"足球脚下技术班","description":"7—11 岁足球基本功与小场地对抗"},
+      {"@type":"Course","name":"青少年足球战术班","description":"12—16 岁足球战术与比赛阅读"},
+      {"@type":"Course","name":"青少年基础体能","description":"8—14 岁速度灵敏与核心稳定训练"},
+      {"@type":"Course","name":"运动综合提高班","description":"6—16 岁篮球足球交替的综合训练"}
+    ]
+  }
+}
+</script>
+
+</body>
+</html>
